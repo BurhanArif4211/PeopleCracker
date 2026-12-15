@@ -1,8 +1,8 @@
 [package]
 name = "PeopleCracker"
-version = "0.1.0"
+version = "0.2.0"
 edition = "2021"
-description = "PeopleTools HashWithSalt (SHA-1 + UTF-16LE) cracker"
+description = "PeopleTools HashWithSalt multi-hash cracker"
 
 [dependencies]
 anyhow = "1"

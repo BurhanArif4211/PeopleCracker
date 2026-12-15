@@ -1,0 +1,17 @@
+[package]
+name = "PeopleCracker"
+version = "0.1.0"
+edition = "2021"
+description = "PeopleTools HashWithSalt (SHA-1 + UTF-16LE) cracker"
+
+[dependencies]
+anyhow = "1"
+base64 = "0.22"
+clap = { version = "4", features = ["derive"] }
+rayon = "1.10"
+sha1 = "0.10"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
